@@ -188,3 +188,7 @@ const r = calcCompatibility(me, idol);
 
 - 아이돌 이름·생일은 공개 정보로 사용(궁합 식별용). 공식 사진·로고 사용 금지. "For entertainment 🌙" 디스클레이머.
 - 타겟에 10대 포함 → 콘텐츠·톤은 밝고 건전하게. 팬덤 "shipping"의 가벼운 재미 수준. 로맨틱 진지 X.
+
+## English 2027 web report beta
+
+The web keeps the free, guest-first experience. The English 2027 digital report is a specific exception to the old web-wide paid-report restriction: public sample, free personalized January–March, and optional USD checkout for April–December and the PDF. See `docs/web-2027-report.md`. No Toss sign-up, purchase gating, or inputs are shared between the web and mini-app. Production payment remains off until the documented approval and setup are complete.

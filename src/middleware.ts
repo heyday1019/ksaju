@@ -39,6 +39,10 @@ export function middleware(request: NextRequest) {
   if (request.nextUrl.pathname.startsWith('/admin')) {
     return adminAuth(request);
   }
+  if (request.nextUrl.pathname === "/2027-report") return NextResponse.next();
+  if (/^\/(en|ko|ja|zh-TW)\/2027-report$/.test(request.nextUrl.pathname)) {
+    const url=request.nextUrl.clone(); url.pathname="/2027-report"; return NextResponse.redirect(url);
+  }
   return intl(request);
 }
 

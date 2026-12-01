@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { ThemeProvider } from "next-themes";
 import { SiteHeader } from "./site-header";
 import { SiteFooter } from "./site-footer";
@@ -16,6 +17,7 @@ export function AppChrome({
   headerLabels,
   showLocaleSwitcher = false,
 }: AppChromeProps) {
+  const pathname=usePathname();
   return (
     <ThemeProvider
       attribute="class"
@@ -38,7 +40,7 @@ export function AppChrome({
             labels={headerLabels}
             showLocaleSwitcher={showLocaleSwitcher}
           />
-          <AnalyticsProvider />
+          {!pathname?.endsWith("/2027-report") && <AnalyticsProvider />}
           <div className="flex flex-1 flex-col">{children}</div>
           <SiteFooter />
         </div>

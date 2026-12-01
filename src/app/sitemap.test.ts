@@ -63,7 +63,11 @@ describe("sitemap", () => {
     }
   });
 
+  it("lists exactly one public English report page", () => {
+    expect(sitemap().map(x=>x.url).filter(x=>x.endsWith("/2027-report"))).toEqual(["https://ksaju.me/2027-report"]);
+  });
+
   it("총 URL = 4 locale × (4 코어 + 4 trust) + 발행 카드 × 4", () => {
-    expect(sitemap()).toHaveLength(32 + publishedSlugs().length * 4);
+    expect(sitemap()).toHaveLength(33 + publishedSlugs().length * 4);
   });
 });

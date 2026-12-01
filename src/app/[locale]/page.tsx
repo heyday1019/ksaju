@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useSyncExternalStore } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import {
   Card,
   CardContent,
@@ -33,6 +33,7 @@ type View = "form" | "welcome" | "result";
 
 export default function Home() {
   const t = useTranslations("Home");
+  const locale = useLocale();
   const [view, setView] = useState<View>("form");
   const [userSaju, setUserSaju] = useState<UserSaju | null>(null);
   const [kst, setKst] = useState<KSTResult | null>(null);
@@ -127,6 +128,7 @@ export default function Home() {
           {t("tagline")}
         </p>
 
+        {locale === "en" && <a href="/2027-report" className="mx-auto block max-w-lg rounded-2xl border border-accent/60 bg-card px-5 py-4 text-sm font-semibold text-primary hover:underline">2027 Saju Report: read a sample or try your free preview</a>}
         <Card className="relative overflow-hidden border-border mt-8 py-6">
           <div
             className="changsal-band absolute top-0 left-0 right-0 h-[18px] z-10"

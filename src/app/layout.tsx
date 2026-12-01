@@ -6,9 +6,9 @@ import {
   Yeon_Sung,
   Noto_Serif_KR,
 } from "next/font/google";
-import Script from "next/script";
-import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next";
+import { SiteTelemetry } from "@/components/analytics/site-telemetry";
+
+
 import { getLocale } from "next-intl/server";
 import "./globals.css";
 
@@ -96,17 +96,7 @@ export default async function RootLayout({
         className={`${geist.variable} ${inter.variable} ${gowunBatang.variable} ${yeonSung.variable} ${notoSerifKR.variable} antialiased bg-background text-foreground font-sans`}
       >
         {children}
-        <Analytics />
-        <SpeedInsights />
-        {/* Google AdSense — publisher ID를 Vercel 환경변수에 추가하면 활성화됨 */}
-        {process.env.NEXT_PUBLIC_ADSENSE_ID && (
-          <Script
-            async
-            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${process.env.NEXT_PUBLIC_ADSENSE_ID}`}
-            crossOrigin="anonymous"
-            strategy="afterInteractive"
-          />
-        )}
+        <SiteTelemetry adsId={process.env.NEXT_PUBLIC_ADSENSE_ID} />
       </body>
     </html>
   );

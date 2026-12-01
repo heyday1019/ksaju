@@ -28,5 +28,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     publishedSlugs().map((slug) => ({ url: url(locale, `/cards/${slug}`), lastModified })),
   );
 
-  return [...core, ...trust, ...cards];
+  return [...core, ...trust, ...cards, { url: `${BASE}/2027-report`, lastModified }];
 }
