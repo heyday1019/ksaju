@@ -5,11 +5,12 @@ const env={ NODE_ENV:"test", WEB_REPORT_PAYMENT_MODE:"sandbox",WEB_REPORT_ORIGIN
 const conf=checkoutConfig(env)!;
 const id="MOCKORDER2027", nonce="a".repeat(32), capId="MOCKCAPTURE2027";
 const ticket=read(conf,issue(conf,"receipt",id,nonce),"receipt")!;
-const amounts={value:"1.00",currency_code:"USD"};
+const amounts={value:"1.99",currency_code:"USD"};
 const order=(status="COMPLETED", value=amounts, captureStatus="COMPLETED", bound=nonce)=>({id,status,purchase_units:[{custom_id:`ksaju-2027-${bound}`,amount:amounts,payments:{captures:[{id:capId,status:captureStatus,amount:value}]}}]});
 const respond=(body:unknown,status=200)=>new Response(JSON.stringify(body),{status});
 
 describe("English report checkout",()=>{
+  it("defaults to the approved $1.99 USD price",()=>{expect(checkoutConfig(env)?.price).toBe("1.99");});
   it("is disabled unless explicitly configured or live-approved",()=>{expect(checkoutConfig({} as NodeJS.ProcessEnv)).toBeNull(); expect(checkoutConfig({...env,WEB_REPORT_PAYMENT_MODE:"live"})).toBeNull(); expect(checkoutConfig({...env,WEB_REPORT_PAYMENT_MODE:"live",WEB_REPORT_LIVE_CONFIRMED:"yes"})).toBeNull();});
   it("rejects altered, expired or wrong-purpose receipts and isolates live from sandbox",()=>{
     const tok=issue(conf,"pending",id,nonce,"1.00",100);

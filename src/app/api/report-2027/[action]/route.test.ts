@@ -3,9 +3,9 @@ import {NextRequest} from "next/server";
 import {POST} from "./route";
 import {PENDING,RECEIPT} from "@/lib/web-report/checkout";
 const origin="http://127.0.0.1:3197", oid="ORDERMOCK2027", cid="CAPTUREMOCK2027";
-const amount={currency_code:"USD",value:"1.00"};
+const amount={currency_code:"USD",value:"1.99"};
 const setup=()=>{
- for(const [k,v] of Object.entries({WEB_REPORT_PAYMENT_MODE:"sandbox",WEB_REPORT_USD:"1.00",WEB_REPORT_ORIGIN:origin,PAYPAL_REPORT_CLIENT_ID:"test",PAYPAL_REPORT_CLIENT_SECRET:"test",WEB_REPORT_SIGNING_KEY:"s".repeat(40)}))vi.stubEnv(k,v);
+ for(const [k,v] of Object.entries({WEB_REPORT_PAYMENT_MODE:"sandbox",WEB_REPORT_USD:"1.99",WEB_REPORT_ORIGIN:origin,PAYPAL_REPORT_CLIENT_ID:"test",PAYPAL_REPORT_CLIENT_SECRET:"test",WEB_REPORT_SIGNING_KEY:"s".repeat(40)}))vi.stubEnv(k,v);
  let orderNonce="", charged=false, refunded=false, captures=0;
  vi.stubGlobal("fetch",vi.fn(async (url:string, opt:RequestInit)=>{
   if(url.endsWith("/v1/oauth2/token"))return Response.json({access_token:"stub"});

@@ -8,7 +8,7 @@ export const RECEIPT_TTL = 365 * 24 * 60 * 60;
 export type Sale = { mode: "sandbox" | "live"; price: "1.00" | "1.99"; origin: string; clientId: string; secret: string; key: string };
 export type Ticket = { kind: "pending" | "receipt"; order: string; nonce: string; price: Sale["price"]; exp: number };
 export function checkoutConfig(env = process.env): Sale | null {
-  const mode = env.WEB_REPORT_PAYMENT_MODE, price = env.WEB_REPORT_USD ?? "1.00";
+  const mode = env.WEB_REPORT_PAYMENT_MODE, price = env.WEB_REPORT_USD ?? "1.99";
   const clientId = env.PAYPAL_REPORT_CLIENT_ID, secret = env.PAYPAL_REPORT_CLIENT_SECRET, key = env.WEB_REPORT_SIGNING_KEY;
   if ((mode !== "sandbox" && mode !== "live") || (price !== "1.00" && price !== "1.99") || !clientId || !secret || !key || key.length < 32) return null;
   try {
