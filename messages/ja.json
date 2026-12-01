@@ -1,8 +1,31 @@
 {
   "SiteHeader": {
     "mySaju": "私の四柱",
-    "inyeon": "縁",
-    "tarot": "タロット"
+    "inyeon": "相性",
+    "tarot": "タロット",
+    "cardGuides": "カード解説",
+    "language": "言語",
+    "navigation": "メインメニュー"
+  },
+  "FeaturedTarot": {
+    "eyebrow": "韓国風タロット",
+    "heading": "カードに描かれた韓国の象徴",
+    "intro": "河回（ハフェ）の仮面をかぶった「愚者」は、どんな意味を持つのでしょうか。韓国ならではのモチーフがタロットの読み方をどう変えるか、代表的な3枚から見てみましょう。",
+    "fool": {
+      "title": "愚者",
+      "description": "頭にずらした河回の仮面と旅の包み"
+    },
+    "hierophant": {
+      "title": "教皇",
+      "description": "蓮の杖と丹青で彩られた寺院の柱"
+    },
+    "wheel": {
+      "title": "運命の輪",
+      "description": "輪の代わりに描かれた伝統遊戯ユンノリの盤"
+    },
+    "all": "すべてのカード解説を見る",
+    "reading": "タロットを引く",
+    "trySaju": "自分の四柱を見る"
   },
   "Tarot": {
     "title": "タロット — 今日のカード",

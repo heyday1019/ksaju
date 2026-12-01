@@ -1,8 +1,31 @@
 {
   "SiteHeader": {
     "mySaju": "내 사주",
-    "inyeon": "인연",
-    "tarot": "타로"
+    "inyeon": "궁합",
+    "tarot": "타로",
+    "cardGuides": "카드 해설",
+    "language": "언어",
+    "navigation": "주 메뉴"
+  },
+  "FeaturedTarot": {
+    "eyebrow": "한국풍 타로",
+    "heading": "타로 그림 속 한국의 상징",
+    "intro": "광대가 하회탈을 쓰면 카드의 의미는 어떻게 달라질까요? 익숙한 타로가 한국의 이미지로 어떻게 새롭게 읽히는지 대표 카드 세 장에서 살펴보세요.",
+    "fool": {
+      "title": "광대",
+      "description": "뒤로 젖힌 하회탈과 길을 떠나는 봇짐"
+    },
+    "hierophant": {
+      "title": "대사",
+      "description": "연꽃 지팡이와 사찰의 단청 기둥"
+    },
+    "wheel": {
+      "title": "운명의 수레바퀴",
+      "description": "수레바퀴 대신 등장하는 전통 윷판"
+    },
+    "all": "전체 카드 해설 보기",
+    "reading": "타로 카드 뽑기",
+    "trySaju": "내 사주 보기"
   },
   "Tarot": {
     "title": "타로 — 오늘의 카드",

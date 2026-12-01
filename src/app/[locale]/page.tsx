@@ -9,6 +9,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import { FeaturedTarot } from "@/components/cards/featured-tarot";
 import { BirthForm } from "@/components/kst/birth-form";
 import { SajuResult } from "@/components/saju/saju-result";
 import { ReturningUserBanner } from "@/components/home/returning-user-banner";
@@ -33,6 +34,7 @@ type View = "form" | "welcome" | "result";
 
 export default function Home() {
   const t = useTranslations("Home");
+  const explore = useTranslations("FeaturedTarot");
   const locale = useLocale();
   const [view, setView] = useState<View>("form");
   const [userSaju, setUserSaju] = useState<UserSaju | null>(null);
@@ -118,18 +120,21 @@ export default function Home() {
   const showResult = view === "result" && !!userSaju && !!kst && !!currentLuck;
 
   return (
-    <div className="flex flex-1 flex-col items-center justify-center px-8 py-10">
-      <div className="max-w-2xl w-full space-y-6 text-center">
-        <h1 className="font-display text-7xl font-bold tracking-tight bg-gradient-to-br from-primary to-accent bg-clip-text text-transparent">
-          KSaju
+    <div className="mx-auto flex w-full max-w-6xl flex-1 flex-col px-4 pb-12 pt-4 sm:px-6 sm:pt-7">
+      <section aria-labelledby="home-title" className="relative mb-5 overflow-hidden rounded-3xl border border-accent/35 bg-card/80 px-5 py-5 text-center shadow-sm sm:mb-6 sm:px-7 sm:py-7">
+        <div className="changsal-band pointer-events-none absolute inset-x-0 top-0 opacity-40" aria-hidden="true" />
+        <h1 id="home-title" className="relative inline-flex flex-wrap items-baseline justify-center gap-x-3 font-display text-5xl font-bold tracking-tight sm:text-6xl">
+          KSaju <span lang="ko" className="hanja text-2xl font-bold tracking-[0.12em] text-primary sm:text-3xl">사주</span>
         </h1>
-        <p className="hanja text-5xl font-bold tracking-[0.4em]">사 주</p>
-        <p className="font-serif italic text-xl text-primary">
-          {t("tagline")}
-        </p>
-
-        {locale === "en" && <a href="/2027-report" className="mx-auto block max-w-lg rounded-2xl border border-accent/60 bg-card px-5 py-4 text-sm font-semibold text-primary hover:underline">2027 Saju Report: read a sample or try your free preview</a>}
-        <Card className="relative overflow-hidden border-border mt-8 py-6">
+        <p className="mt-2 font-serif text-base italic text-foreground sm:text-lg">{t("tagline")}</p>
+        <div className="mt-3 flex flex-wrap justify-center gap-x-4 gap-y-1">
+          <a href="#my-saju" className="inline-flex min-h-11 items-center rounded-md text-sm font-bold text-foreground underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">{explore("trySaju")} <span className="ml-1" aria-hidden="true">↓</span></a>
+          {locale === "en" && <a href="/2027-report" className="inline-flex min-h-11 items-center rounded-xl border border-accent/50 bg-secondary/80 px-3 text-sm font-bold text-foreground hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">2027 Saju Report · Free preview <span className="ml-2" aria-hidden="true">→</span></a>}
+        </div>
+      </section>
+      <div className="grid items-start gap-5 lg:grid-cols-2 lg:gap-6">
+        <FeaturedTarot />
+        <Card id="my-saju" className="relative scroll-mt-4 overflow-hidden border-border py-6 text-center">
           <div
             className="changsal-band absolute top-0 left-0 right-0 h-[18px] z-10"
             style={{ backgroundSize: "40px 18px" }}
@@ -186,9 +191,9 @@ export default function Home() {
             style={{ backgroundSize: "40px 18px" }}
           />
         </Card>
+      </div>
 
-        {/* Support section */}
-        <div className="mt-2 pt-6 border-t border-border/40 space-y-3">
+      <div className="mx-auto mt-8 w-full max-w-2xl space-y-3 border-t border-border/40 pt-6 text-center">
           <h2 className="font-display text-xl font-semibold">Enjoying KSaju? ☕</h2>
           <p className="text-sm text-muted-foreground">
             It&apos;s free — and your support keeps it growing.
@@ -205,7 +210,6 @@ export default function Home() {
           <p className="text-xs text-muted-foreground/70">
             Built solo with love from Seoul 🌾
           </p>
-        </div>
       </div>
     </div>
   );

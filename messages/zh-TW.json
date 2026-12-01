@@ -1,8 +1,31 @@
 {
   "SiteHeader": {
     "mySaju": "我的四柱",
-    "inyeon": "緣分",
-    "tarot": "塔羅"
+    "inyeon": "配對",
+    "tarot": "塔羅",
+    "cardGuides": "牌義解說",
+    "language": "語言",
+    "navigation": "主選單"
+  },
+  "FeaturedTarot": {
+    "eyebrow": "韓風塔羅",
+    "heading": "塔羅牌中的韓國意象",
+    "intro": "戴上河回假面的愚者，會讓牌義有什麼不同？從三張代表牌開始，看看韓國傳統圖像如何為熟悉的塔羅帶來新的解讀。",
+    "fool": {
+      "title": "愚者",
+      "description": "向後掀起的河回假面與旅人的包袱"
+    },
+    "hierophant": {
+      "title": "教皇",
+      "description": "蓮花手杖與寺院的丹青彩柱"
+    },
+    "wheel": {
+      "title": "命運之輪",
+      "description": "取代輪盤的韓國傳統擲柶棋盤"
+    },
+    "all": "瀏覽所有牌義",
+    "reading": "試抽塔羅牌",
+    "trySaju": "查看我的四柱"
   },
   "Tarot": {
     "title": "塔羅 — 今日之牌",

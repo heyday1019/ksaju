@@ -2,19 +2,22 @@
 
 import { usePathname } from "next/navigation";
 import { ThemeProvider } from "next-themes";
-import { SiteHeader } from "./site-header";
+import type { Locale } from "@/i18n/routing";
+import { SiteHeader, type HeaderLabels } from "./site-header";
 import { SiteFooter } from "./site-footer";
 import { AnalyticsProvider } from "@/components/analytics/analytics-provider";
 
 interface AppChromeProps {
   children: React.ReactNode;
-  headerLabels?: { mySaju: string; inyeon: string; tarot: string };
+  headerLabels?: HeaderLabels;
+  locale?: Locale;
   showLocaleSwitcher?: boolean;
 }
 
 export function AppChrome({
   children,
   headerLabels,
+  locale,
   showLocaleSwitcher = false,
 }: AppChromeProps) {
   const pathname=usePathname();
@@ -38,6 +41,7 @@ export function AppChrome({
         <div className="relative z-10 flex min-h-screen flex-col">
           <SiteHeader
             labels={headerLabels}
+            locale={locale}
             showLocaleSwitcher={showLocaleSwitcher}
           />
           {!pathname?.endsWith("/2027-report") && <AnalyticsProvider />}
