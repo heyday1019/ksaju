@@ -1,12 +1,7 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-
-export const FEATURED_TAROT = [
-  { slug: "the-fool", image: "major-00-fool.webp", label: "fool" },
-  { slug: "the-hierophant", image: "major-05-hierophant.webp", label: "hierophant" },
-  { slug: "wheel-of-fortune", image: "major-10-wheel.webp", label: "wheel" },
-] as const;
+import { FEATURED_TAROT } from "./featured-tarot-data";
 
 export function FeaturedTarot({ inLibrary = false }: { inLibrary?: boolean }) {
   const t = useTranslations("FeaturedTarot");

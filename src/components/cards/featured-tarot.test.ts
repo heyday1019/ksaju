@@ -1,6 +1,6 @@
 import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { FEATURED_TAROT } from "./featured-tarot";
+import { FEATURED_TAROT } from "./featured-tarot-data";
 import { cardBySlug, getGuide, publishedSlugs } from "@/lib/card-guides";
 import { routing } from "@/i18n/routing";
 
