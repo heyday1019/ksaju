@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, useEffect, useSyncExternalStore } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import {
@@ -46,12 +47,15 @@ export default function Home() {
 
   // 재방문 감지: localStorage에 UserSaju + BirthData 있으면 welcome 뷰로
   useEffect(() => {
-    const cached = loadUserSaju();
-    const birth = loadBirthData();
-    if (cached && birth) {
-      setUserSaju(cached);
-      setView("welcome");
-    }
+    const timer = window.setTimeout(() => {
+      const cached = loadUserSaju();
+      const birth = loadBirthData();
+      if (cached && birth) {
+        setUserSaju(cached);
+        setView("welcome");
+      }
+    }, 0);
+    return () => window.clearTimeout(timer);
   }, []);
 
   const handleContinue = async () => {
@@ -115,7 +119,6 @@ export default function Home() {
     }
   };
 
-  const showForm = view === "form" || (!userSaju && view !== "result");
   const showWelcome = view === "welcome" && !!userSaju;
   const showResult = view === "result" && !!userSaju && !!kst && !!currentLuck;
 
@@ -129,7 +132,7 @@ export default function Home() {
         <p className="mt-2 font-serif text-base italic text-foreground sm:text-lg">{t("tagline")}</p>
         <div className="mt-3 flex flex-wrap justify-center gap-x-4 gap-y-1">
           <a href="#my-saju" className="inline-flex min-h-11 items-center rounded-md text-sm font-bold text-foreground underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">{explore("trySaju")} <span className="ml-1" aria-hidden="true">↓</span></a>
-          {locale === "en" && <a href="/2027-report" className="inline-flex min-h-11 items-center rounded-xl border border-accent/50 bg-secondary/80 px-3 text-sm font-bold text-foreground hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">2027 Saju Report · Free preview <span className="ml-2" aria-hidden="true">→</span></a>}
+          {locale === "en" && <Link href="/2027-report" className="inline-flex min-h-11 items-center rounded-xl border border-accent/50 bg-secondary/80 px-3 text-sm font-bold text-foreground hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">2027 Saju Report · Free preview <span className="ml-2" aria-hidden="true">→</span></Link>}
         </div>
       </section>
       <div className="grid items-start gap-5 lg:grid-cols-2 lg:gap-6">
