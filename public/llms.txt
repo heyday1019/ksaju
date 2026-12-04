@@ -1,0 +1,12 @@
+# KSaju
+
+> Independent Korean saju and tarot project. Guides and tools are for entertainment and reflection, not professional advice or predictions.
+
+## Public pages
+- [About KSaju](https://ksaju.me/about): What saju is, how the site works, and contact information.
+- [Frequently asked questions](https://ksaju.me/faq): Calculation, birth input, privacy, and support.
+- [Korean tarot card meanings](https://ksaju.me/cards): Card illustrations, Korean cultural motifs, and interpretation guides.
+- [2027 Korean saju report](https://ksaju.me/2027-report): English public sample and January to March preview.
+- [한국어 사이트](https://ksaju.me/ko): 사주·인연·한국 타로.
+- [日本語サイト](https://ksaju.me/ja): 四柱推命と韓国タロット。
+- [繁體中文網站](https://ksaju.me/zh-TW): 韓國四柱命理與塔羅。

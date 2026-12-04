@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { localeUrl, pageMetadata, schemaJson, SITE_ID } from "@/lib/seo";
 import { NextIntlClientProvider } from "next-intl";
 import en from "../../../messages/en.json";
 import { AppChrome } from "@/components/layout/app-chrome";
@@ -8,7 +8,7 @@ import { ReportForm, Preview } from "@/components/report-2027/form";
 
 const title = "2027 Korean Saju Yearly Report";
 const description = "Read a sample Korean saju report for 2027, the Year of the Fire Goat. Try your own January to March preview without signing up.";
-export const metadata:Metadata = {title,description,alternates:{canonical:"/2027-report"},referrer:"no-referrer",openGraph:{title,description,url:"/2027-report"}};
+export const metadata = { ...pageMetadata("en", "/2027-report", title, description, false), referrer:"no-referrer" as const };
 
 export default function Page() {
   const config=checkoutConfig();
@@ -16,6 +16,10 @@ export default function Page() {
   const sample=calculateChart(sampleBirth);
   return (
     <NextIntlClientProvider locale="en" messages={en}><AppChrome>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: schemaJson({
+      "@context": "https://schema.org", "@type": "WebPage", name: title, description,
+      url: localeUrl("en", "/2027-report"), inLanguage: "en", isPartOf: { "@id": SITE_ID },
+    }) }} />
     <div className="mx-auto w-full max-w-5xl px-5 pb-20 pt-9 sm:px-9 sm:pt-14">
       <div className="relative overflow-hidden rounded-[28px] border border-[#655371] bg-[#23172c] px-6 py-10 text-[#fff6e5] sm:px-12 sm:py-16">
         <span className="pointer-events-none absolute -right-7 -top-12 select-none font-display text-[11rem] text-[#f4c95d]/10 sm:right-3 sm:text-[16rem]" aria-hidden>丁未</span>

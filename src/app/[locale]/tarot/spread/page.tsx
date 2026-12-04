@@ -1,10 +1,12 @@
-import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
+import { pageMetadata, type LocaleParams } from "@/lib/seo";
 import { SpreadView } from "@/components/tarot/spread/spread-view";
 
-export const metadata: Metadata = {
-  title: "Past · Present · Future Tarot · KSaju",
-  description: "Draw a 3-card past, present & future tarot spread, personalized by your saju.",
-};
+export async function generateMetadata({ params }: LocaleParams) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "TarotSpread" });
+  return pageMetadata(locale, "/tarot/spread", t("metaTitle"), t("metaDescription"));
+}
 
 export default function TarotSpreadPage() {
   return <SpreadView />;

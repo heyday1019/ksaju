@@ -38,7 +38,9 @@
     "shareButton": "Share ✨",
     "changeBirthday": "Change birthday",
     "spreadCta": "Try the Past · Present · Future spread →",
-    "cardsCta": "Read what every card means →"
+    "cardsCta": "Read what every card means →",
+    "metaTitle": "Korean Tarot Card of the Day",
+    "metaDescription": "Draw your daily Korean tarot card."
   },
   "TarotSpread": {
     "title": "Past · Present · Future",
@@ -54,7 +56,9 @@
     "retry": "Try again 🔄",
     "shareButton": "Share ✨",
     "replay": "Draw again 🔄",
-    "disclaimer": "For entertainment 🌙"
+    "disclaimer": "For entertainment 🌙",
+    "metaTitle": "Past, Present and Future Tarot",
+    "metaDescription": "Try a three-card Korean tarot spread."
   },
   "Cards": {
     "metaTitle": "Tarot Card Meanings",
@@ -76,7 +80,8 @@
     "relatedHeading": "Related cards",
     "ctaTarot": "Pull your daily card →",
     "ctaDeck": "Get the full deck →",
-    "backToHub": "← All card meanings"
+    "backToHub": "← All card meanings",
+    "guideMetaTitle": "{card} Tarot Card Meaning"
   },
   "SiteFooter": {
     "cards": "Card meanings",
@@ -93,14 +98,21 @@
     "cardTitle": "When were you born?",
     "cardSubtitle": "Korea uses KST · we'll convert for you",
     "tagline": "Saju, but make it K.",
-    "formHook": "Find out your Korean saju — then check your chemistry with your K-pop bias. Free, 30 seconds. ✨"
+    "formHook": "Find out your Korean saju — then check your chemistry with your K-pop bias. Free, 30 seconds. ✨",
+    "metaTitle": "KSaju · Korean Saju Compatibility for K-pop Fans",
+    "metaDescription": "Explore Korean saju, K-pop compatibility, and Korean tarot card meanings.",
+    "supportCta": "☕ Buy me a coffee",
+    "builtInSeoul": "An independent project made in Seoul."
   },
   "BirthForm": {
     "dateLabel": "Birth date",
     "timeLabel": "Birth time (optional)",
     "timePlaceholder": "Not sure — skip it",
     "submit": "Read my saju →",
-    "submitting": "Calculating..."
+    "submitting": "Calculating...",
+    "birthTimeHint": "Optional: Add your birth time to include the hour pillar.",
+    "birthPlace": "Birthplace",
+    "birthPlaceHint": "Set from your browser’s time zone. Change it if you were born elsewhere."
   },
   "SajuResult": {
     "dayMasterLabel": "Your Day Master",
@@ -130,7 +142,9 @@
     "selfSubmit": "See my saju",
     "selfSubmitting": "Reading...",
     "idolSectionTitle": "K-pop Compatibility",
-    "partnerSectionTitle": "Someone Special"
+    "partnerSectionTitle": "Someone Special",
+    "metaTitle": "Inyeon: Saju Compatibility",
+    "metaDescription": "Compare your saju with a partner or K-pop artist."
   },
   "CompatibilityModal": {
     "viewAgain": "View result again ✨",
@@ -143,7 +157,7 @@
     "tryAgain": "Try again"
   },
   "About": {
-    "metaTitle": "About · KSaju",
+    "metaTitle": "About",
     "metaDescription": "KSaju is a fun, free saju toy for K-pop fans. Saju, but make it K. 🌙",
     "title": "About KSaju",
     "tagline": "KSaju is saju, but make it K.",
@@ -161,10 +175,12 @@
     "notHeading": "What KSaju is not",
     "notBody": "A serious fortune-telling service. We don't sell deep readings or tell you what to do with your life. KSaju is for fun and for sharing — a playful way to connect with K-pop and a slice of Korean culture.",
     "disclaimer": "For entertainment 🌙",
-    "back": "← Back to KSaju"
+    "back": "← Back to KSaju",
+    "operatorHeading": "Who runs KSaju?",
+    "operatorBody": "KSaju is an independent project made in Seoul. For questions or corrections, email"
   },
   "FAQ": {
-    "metaTitle": "FAQ · KSaju",
+    "metaTitle": "FAQ",
     "metaDescription": "Common questions about KSaju — what saju is, how compatibility works, and your privacy.",
     "title": "FAQ",
     "q1": "Is this real fortune-telling?",
@@ -186,7 +202,7 @@
     "back": "← Back to KSaju"
   },
   "Privacy": {
-    "metaTitle": "Privacy · KSaju",
+    "metaTitle": "Privacy",
     "metaDescription": "How KSaju handles your data. For entertainment 🌙",
     "title": "Privacy",
     "intro": "KSaju is a fun, for-entertainment saju toy. We keep data collection to a minimum.",
@@ -204,7 +220,7 @@
     "back": "← Back to KSaju"
   },
   "Terms": {
-    "metaTitle": "Terms of Use · KSaju",
+    "metaTitle": "Terms of Use",
     "metaDescription": "The simple, human terms of using KSaju. For entertainment 🌙",
     "title": "Terms of Use",
     "intro": "By using KSaju, you agree to these simple terms. We've kept them short and human.",

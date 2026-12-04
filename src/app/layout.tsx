@@ -49,7 +49,6 @@ export const metadata: Metadata = {
     "Discover your Korean saju (사주) compatibility with your bias. " +
     "1,000 years of Korean fortune wisdom, made shareable for the K-content generation.",
   keywords: ["saju", "korean fortune", "kpop compatibility", "kpop saju", "inyeon", "사주"],
-  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "en_US",

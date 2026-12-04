@@ -1,18 +1,27 @@
-import type { Metadata } from "next";
+import { pageMetadata, localeUrl, schemaJson, SITE_ID, type LocaleParams } from "@/lib/seo";
 import { getTranslations } from "next-intl/server";
 import { Link as LocaleLink } from "@/i18n/navigation";
 
-export async function generateMetadata(): Promise<Metadata> {
-  const t = await getTranslations("FAQ");
-  return { title: t("metaTitle"), description: t("metaDescription") };
+export async function generateMetadata({ params }: LocaleParams) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "FAQ" });
+  return pageMetadata(locale, "/faq", t("metaTitle"), t("metaDescription"));
 }
 
-export default async function FaqPage() {
-  const t = await getTranslations("FAQ");
+export default async function FaqPage({ params }: LocaleParams) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "FAQ" });
 
   return (
     <div className="flex flex-1 flex-col items-center px-8 py-12">
       <article className="w-full max-w-2xl space-y-5 text-sm leading-relaxed text-foreground">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: schemaJson({
+          "@context": "https://schema.org", "@type": "FAQPage", url: localeUrl(locale, "/faq"),
+          inLanguage: locale, isPartOf: { "@id": SITE_ID },
+          mainEntity: [1, 2, 3, 4, 5, 6, 7, 8].map(n => ({ "@type": "Question", name: t(`q${n}`),
+            acceptedAnswer: { "@type": "Answer", text: t(`a${n}`) + (n === 8 ? " ksaju.me@gmail.com." : "") },
+          })),
+        }) }} />
         <h1 className="font-display text-3xl font-bold">{t("title")}</h1>
 
         <section className="space-y-2">

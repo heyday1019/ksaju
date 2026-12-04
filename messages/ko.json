@@ -38,7 +38,9 @@
     "shareButton": "공유하기 ✨",
     "changeBirthday": "생일 변경",
     "spreadCta": "과거·현재·미래 스프레드 해보기 →",
-    "cardsCta": "카드별 의미 읽어보기 →"
+    "cardsCta": "카드별 의미 읽어보기 →",
+    "metaTitle": "오늘의 한국 타로",
+    "metaDescription": "한국의 상징이 담긴 오늘의 타로 카드를 뽑아 보세요."
   },
   "TarotSpread": {
     "title": "과거 · 현재 · 미래",
@@ -54,7 +56,9 @@
     "retry": "다시 시도 🔄",
     "shareButton": "공유 ✨",
     "replay": "다시 뽑기 🔄",
-    "disclaimer": "재미로 보는 거예요 🌙"
+    "disclaimer": "재미로 보는 거예요 🌙",
+    "metaTitle": "과거·현재·미래 타로",
+    "metaDescription": "세 장의 타로 카드로 과거·현재·미래를 살펴보세요."
   },
   "Cards": {
     "metaTitle": "타로 카드 의미",
@@ -76,7 +80,8 @@
     "relatedHeading": "관련 카드",
     "ctaTarot": "오늘의 카드 뽑기 →",
     "ctaDeck": "전체 덱 받기 →",
-    "backToHub": "← 전체 카드 해설"
+    "backToHub": "← 전체 카드 해설",
+    "guideMetaTitle": "타로 카드 해설: {card}"
   },
   "SiteFooter": {
     "cards": "카드 해설",
@@ -93,14 +98,21 @@
     "cardTitle": "생일을 입력하세요",
     "cardSubtitle": "한국 표준시(KST)로 변환해드립니다",
     "tagline": "한국의 사주와 타로를 한곳에서",
-    "formHook": "내 사주를 확인하고, 최애 아이돌과의 궁합도 바로 체크! 무료 · 30초면 끝. ✨"
+    "formHook": "내 사주를 확인하고, 최애 아이돌과의 궁합도 바로 체크! 무료 · 30초면 끝. ✨",
+    "metaTitle": "KSaju · 한국 사주와 타로, K-pop 궁합",
+    "metaDescription": "내 사주와 인연을 알아보고 한국의 상징이 담긴 타로 카드 해설을 읽어 보세요.",
+    "supportCta": "☕ 커피 한 잔 후원하기",
+    "builtInSeoul": "서울에서 만든 독립 프로젝트예요."
   },
   "BirthForm": {
     "dateLabel": "생년월일",
     "timeLabel": "태어난 시간 (선택)",
     "timePlaceholder": "모르면 넘어가세요",
     "submit": "내 사주 보기 →",
-    "submitting": "계산 중..."
+    "submitting": "계산 중...",
+    "birthTimeHint": "선택 사항: 태어난 시간을 입력하면 시주(時柱)까지 볼 수 있어요.",
+    "birthPlace": "출생지",
+    "birthPlaceHint": "브라우저의 시간대를 바탕으로 설정했어요. 다른 곳에서 태어났다면 변경해 주세요."
   },
   "SajuResult": {
     "dayMasterLabel": "일간",
@@ -130,7 +142,9 @@
     "selfSubmit": "내 사주 보기",
     "selfSubmitting": "읽는 중...",
     "idolSectionTitle": "K-팝 스타와의 궁합",
-    "partnerSectionTitle": "소중한 사람과의 궁합"
+    "partnerSectionTitle": "소중한 사람과의 궁합",
+    "metaTitle": "인연: 사주 궁합",
+    "metaDescription": "나와 상대방 또는 K-pop 아티스트의 사주 궁합을 살펴보세요."
   },
   "CompatibilityModal": {
     "viewAgain": "결과 다시 보기 ✨",
@@ -143,7 +157,7 @@
     "tryAgain": "다시 시도"
   },
   "About": {
-    "metaTitle": "소개 · KSaju",
+    "metaTitle": "소개",
     "metaDescription": "KSaju는 K-pop 팬을 위한 무료 사주 토이앱이에요. Saju, but make it K. 🌙",
     "title": "KSaju 소개",
     "tagline": "KSaju는 사주, but make it K.",
@@ -161,10 +175,12 @@
     "notHeading": "KSaju가 아닌 것",
     "notBody": "진지한 운세 상담 서비스가 아니에요. 깊은 리딩을 판매하거나 인생 결정을 대신해주지 않아요. KSaju는 K-pop과 한국 문화를 즐겁고 가볍게 연결하는 놀이예요.",
     "disclaimer": "오락 목적으로만 🌙",
-    "back": "← KSaju로 돌아가기"
+    "back": "← KSaju로 돌아가기",
+    "operatorHeading": "누가 운영하나요?",
+    "operatorBody": "KSaju는 서울에서 만든 독립 프로젝트예요. 문의나 정정 요청은 아래 이메일로 보내주세요."
   },
   "FAQ": {
-    "metaTitle": "자주 묻는 질문 · KSaju",
+    "metaTitle": "자주 묻는 질문",
     "metaDescription": "KSaju에 대한 자주 묻는 질문 — 사주란 무엇인지, 궁합 계산 방법, 개인정보 처리.",
     "title": "자주 묻는 질문",
     "q1": "실제 운세 서비스인가요?",
@@ -186,7 +202,7 @@
     "back": "← KSaju로 돌아가기"
   },
   "Privacy": {
-    "metaTitle": "개인정보 처리방침 · KSaju",
+    "metaTitle": "개인정보 처리방침",
     "metaDescription": "KSaju의 데이터 처리 방식. For entertainment 🌙",
     "title": "개인정보 처리방침",
     "intro": "KSaju는 오락 목적의 사주 토이앱이에요. 데이터 수집을 최소화하고 있어요.",
@@ -204,7 +220,7 @@
     "back": "← KSaju로 돌아가기"
   },
   "Terms": {
-    "metaTitle": "이용약관 · KSaju",
+    "metaTitle": "이용약관",
     "metaDescription": "KSaju 이용에 관한 간단한 약관. For entertainment 🌙",
     "title": "이용약관",
     "intro": "KSaju를 이용하시면 아래 간단한 약관에 동의하시는 것으로 봐요. 짧고 쉽게 작성했어요.",

@@ -1,27 +1,13 @@
-import type { Metadata } from "next";
+import { pageMetadata, type LocaleParams } from "@/lib/seo";
 import { getTranslations } from "next-intl/server";
-import { routing, type Locale } from "@/i18n/routing";
-import { getPathname } from "@/i18n/navigation";
+import type { Locale } from "@/i18n/routing";
 import { FeaturedTarot } from "@/components/cards/featured-tarot";
 import { CardGrid } from "@/components/cards/card-grid";
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}): Promise<Metadata> {
+export async function generateMetadata({ params }: LocaleParams) {
   const { locale } = await params;
-  const t = await getTranslations("Cards");
-  return {
-    title: t("metaTitle"),
-    description: t("metaDescription"),
-    alternates: {
-      canonical: getPathname({ locale: locale as Locale, href: "/cards" }),
-      languages: Object.fromEntries(
-        routing.locales.map((l) => [l, getPathname({ locale: l, href: "/cards" })]),
-      ),
-    },
-  };
+  const t = await getTranslations({ locale, namespace: "Cards" });
+  return pageMetadata(locale, "/cards", t("metaTitle"), t("metaDescription"));
 }
 
 export default async function CardsHubPage({

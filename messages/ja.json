@@ -38,7 +38,9 @@
     "shareButton": "シェア ✨",
     "changeBirthday": "誕生日を変更",
     "spreadCta": "過去・現在・未来のスプレッドを試す →",
-    "cardsCta": "各カードの意味を読む →"
+    "cardsCta": "各カードの意味を読む →",
+    "metaTitle": "今日の韓国タロット",
+    "metaDescription": "韓国のモチーフを描いた今日のタロットカードを引いてみましょう。"
   },
   "TarotSpread": {
     "title": "過去 · 現在 · 未来",
@@ -54,7 +56,9 @@
     "retry": "もう一度試す 🔄",
     "shareButton": "シェア ✨",
     "replay": "もう一度引く 🔄",
-    "disclaimer": "エンタメ目的です 🌙"
+    "disclaimer": "エンタメ目的です 🌙",
+    "metaTitle": "過去・現在・未来のタロット",
+    "metaDescription": "3枚の韓国タロットで過去・現在・未来を見てみましょう。"
   },
   "Cards": {
     "metaTitle": "タロットカードの意味",
@@ -76,7 +80,8 @@
     "relatedHeading": "関連カード",
     "ctaTarot": "今日のカードを引く →",
     "ctaDeck": "デッキ全体を入手 →",
-    "backToHub": "← カード解説一覧"
+    "backToHub": "← カード解説一覧",
+    "guideMetaTitle": "タロットカードの意味：{card}"
   },
   "SiteFooter": {
     "cards": "カード解説",
@@ -93,14 +98,21 @@
     "cardTitle": "あなたの生年月日は？",
     "cardSubtitle": "韓国標準時(KST)に変換します",
     "tagline": "韓国の四柱とタロットを、ひとつの場所で。",
-    "formHook": "あなたの四柱推命を調べて、推しアイドルとの相性もチェック！無料 · 30秒で完了. ✨"
+    "formHook": "あなたの四柱推命を調べて、推しアイドルとの相性もチェック！無料 · 30秒で完了. ✨",
+    "metaTitle": "KSaju · 韓国の四柱推命・タロット・K-pop相性",
+    "metaDescription": "韓国の四柱推命、K-popアーティストとの相性、韓国タロットのカード解説を楽しめます。",
+    "supportCta": "☕ コーヒーで応援する",
+    "builtInSeoul": "ソウルで作られた個人プロジェクトです。"
   },
   "BirthForm": {
     "dateLabel": "生年月日",
     "timeLabel": "出生時刻（任意）",
     "timePlaceholder": "わからない場合はスキップ",
     "submit": "四柱を見る →",
-    "submitting": "計算中..."
+    "submitting": "計算中...",
+    "birthTimeHint": "任意：出生時刻を入力すると時柱も表示されます。",
+    "birthPlace": "出生地",
+    "birthPlaceHint": "ブラウザーのタイムゾーンをもとに設定しています。出生地が異なる場合は変更してください。"
   },
   "SajuResult": {
     "dayMasterLabel": "日干",
@@ -130,7 +142,9 @@
     "selfSubmit": "四柱を見る",
     "selfSubmitting": "読み込み中...",
     "idolSectionTitle": "K-POPとの相性",
-    "partnerSectionTitle": "大切な人との相性"
+    "partnerSectionTitle": "大切な人との相性",
+    "metaTitle": "縁：四柱推命の相性",
+    "metaDescription": "パートナーやK-popアーティストとの相性を四柱推命で見てみましょう。"
   },
   "CompatibilityModal": {
     "viewAgain": "結果をもう一度見る ✨",
@@ -143,7 +157,7 @@
     "tryAgain": "もう一度試す"
   },
   "About": {
-    "metaTitle": "KSajuについて",
+    "metaTitle": "サービスについて",
     "metaDescription": "KSajuはK-popファンのための無料の四柱推命トイアプリです。Saju, but make it K. 🌙",
     "title": "KSajuについて",
     "tagline": "KSajuは四柱推命、K-popスタイルで。",
@@ -161,10 +175,12 @@
     "notHeading": "KSajuでないもの",
     "notBody": "本格的な占いサービスではありません。深いリーディングの販売や人生の決断の代行はしていません。KSajuはK-popと韓国文化を楽しくつなぐエンタメです。",
     "disclaimer": "エンタメ目的のみ 🌙",
-    "back": "← KSajuに戻る"
+    "back": "← KSajuに戻る",
+    "operatorHeading": "運営について",
+    "operatorBody": "KSajuはソウルで作られた個人プロジェクトです。お問い合わせや訂正のご連絡はこちらへ。"
   },
   "FAQ": {
-    "metaTitle": "よくある質問 · KSaju",
+    "metaTitle": "よくある質問",
     "metaDescription": "KSajuに関するよくある質問 — 四柱推命とは何か、相性計算の方法、プライバシーについて。",
     "title": "よくある質問",
     "q1": "本物の占いですか？",
@@ -186,7 +202,7 @@
     "back": "← KSajuに戻る"
   },
   "Privacy": {
-    "metaTitle": "プライバシーポリシー · KSaju",
+    "metaTitle": "プライバシーポリシー",
     "metaDescription": "KSajuのデータの取り扱い方について。エンタメ目的のみ 🌙",
     "title": "プライバシーポリシー",
     "intro": "KSajuはエンタメ目的の四柱推命トイアプリです。データ収集は最小限に抑えています。",
@@ -204,7 +220,7 @@
     "back": "← KSajuに戻る"
   },
   "Terms": {
-    "metaTitle": "利用規約 · KSaju",
+    "metaTitle": "利用規約",
     "metaDescription": "KSajuのシンプルな利用規約。エンタメ目的のみ 🌙",
     "title": "利用規約",
     "intro": "KSajuをご利用いただくことで、以下のシンプルな規約に同意したものとみなします。短くわかりやすくまとめました。",
