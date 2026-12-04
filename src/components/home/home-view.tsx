@@ -197,9 +197,9 @@ export default function Home() {
       </div>
 
       <div className="mx-auto mt-8 w-full max-w-2xl space-y-3 border-t border-border/40 pt-6 text-center">
-          <h2 className="font-display text-xl font-semibold">Enjoying KSaju? ☕</h2>
+          <h2 className="font-display text-xl font-semibold">{t("supportHeading")}</h2>
           <p className="text-sm text-muted-foreground">
-            It&apos;s free — and your support keeps it growing.
+            {t("supportDescription")}
           </p>
           <a
             href="https://ko-fi.com/ksaju"

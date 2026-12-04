@@ -102,7 +102,9 @@
     "metaTitle": "KSaju · 韓国の四柱推命・タロット・K-pop相性",
     "metaDescription": "韓国の四柱推命、K-popアーティストとの相性、韓国タロットのカード解説を楽しめます。",
     "supportCta": "☕ コーヒーで応援する",
-    "builtInSeoul": "ソウルで作られた個人プロジェクトです。"
+    "builtInSeoul": "ソウルで作られた個人プロジェクトです。",
+    "supportHeading": "KSajuを楽しんでいますか？ ☕",
+    "supportDescription": "無料で使えます。皆さまの応援が運営の支えになります。"
   },
   "BirthForm": {
     "dateLabel": "生年月日",

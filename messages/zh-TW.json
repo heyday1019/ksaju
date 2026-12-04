@@ -102,7 +102,9 @@
     "metaTitle": "KSaju · 韓國四柱命理、塔羅與 K-pop 配對",
     "metaDescription": "探索韓國四柱命理、K-pop 配對和融入韓國文化的塔羅牌解說。",
     "supportCta": "☕ 請我喝杯咖啡",
-    "builtInSeoul": "在首爾製作的獨立專案。"
+    "builtInSeoul": "在首爾製作的獨立專案。",
+    "supportHeading": "喜歡 KSaju 嗎？☕",
+    "supportDescription": "本站免費使用，你的支持有助於維持營運。"
   },
   "BirthForm": {
     "dateLabel": "生日",

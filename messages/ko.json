@@ -102,7 +102,9 @@
     "metaTitle": "KSaju · 한국 사주와 타로, K-pop 궁합",
     "metaDescription": "내 사주와 인연을 알아보고 한국의 상징이 담긴 타로 카드 해설을 읽어 보세요.",
     "supportCta": "☕ 커피 한 잔 후원하기",
-    "builtInSeoul": "서울에서 만든 독립 프로젝트예요."
+    "builtInSeoul": "서울에서 만든 독립 프로젝트예요.",
+    "supportHeading": "KSaju가 마음에 드셨나요? ☕",
+    "supportDescription": "무료로 이용할 수 있어요. 보내주신 후원은 서비스 운영에 도움이 됩니다."
   },
   "BirthForm": {
     "dateLabel": "생년월일",
