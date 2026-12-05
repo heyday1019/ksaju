@@ -21,7 +21,7 @@ export async function CardGrid({ locale }: { locale: Locale }) {
     .filter((c): c is TarotCard => c !== null);
 
   return (
-    <div className="w-full max-w-3xl space-y-10">
+    <div id="all-card-guides" className="w-full max-w-3xl scroll-mt-5 space-y-10">
       {SUIT_ORDER.map((suit) => {
         const inSuit = cards.filter((c) => c.suit === suit);
         if (inSuit.length === 0) return null;

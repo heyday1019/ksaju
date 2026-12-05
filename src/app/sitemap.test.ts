@@ -11,19 +11,19 @@ describe("sitemap", () => {
 
   it("JA 코어 라우트 포함", () => {
     const urls = sitemap().map((e) => e.url);
-    expect(urls).toContain("https://ksaju.me/ja/");
+    expect(urls).toContain("https://ksaju.me/ja");
     expect(urls).toContain("https://ksaju.me/ja/inyeon");
   });
 
   it("KO 코어 라우트 포함", () => {
     const urls = sitemap().map((e) => e.url);
-    expect(urls).toContain("https://ksaju.me/ko/");
+    expect(urls).toContain("https://ksaju.me/ko");
     expect(urls).toContain("https://ksaju.me/ko/inyeon");
   });
 
   it("ZH-TW 코어 라우트 포함", () => {
     const urls = sitemap().map((e) => e.url);
-    expect(urls).toContain("https://ksaju.me/zh-TW/");
+    expect(urls).toContain("https://ksaju.me/zh-TW");
     expect(urls).toContain("https://ksaju.me/zh-TW/inyeon");
   });
 
@@ -63,7 +63,24 @@ describe("sitemap", () => {
     }
   });
 
-  it("총 URL = 4 locale × (4 코어 + 4 trust) + 발행 카드 × 4", () => {
-    expect(sitemap()).toHaveLength(32 + publishedSlugs().length * 4);
+  it("lists exactly one public English report page", () => {
+    expect(sitemap().map(x=>x.url).filter(x=>x.endsWith("/2027-report"))).toEqual(["https://ksaju.me/2027-report"]);
+  });
+
+  it("uses reciprocal hreflang and never invents lastmod", () => {
+    const map = new Map(sitemap().map(e => [e.url, e]));
+    expect(map.get("https://ksaju.me/ko/faq")?.alternates?.languages).toEqual({
+      en: "https://ksaju.me/faq", ja: "https://ksaju.me/ja/faq", ko: "https://ksaju.me/ko/faq",
+      "zh-TW": "https://ksaju.me/zh-TW/faq", "x-default": "https://ksaju.me/faq",
+    });
+    for (const e of map.values()) {
+      expect(e.lastModified).toBeUndefined();
+      for (const url of Object.values(e.alternates?.languages ?? {})) expect(map.get(String(url))?.alternates?.languages).toEqual(e.alternates?.languages);
+    }
+    expect(map.get("https://ksaju.me/2027-report")?.alternates).toBeUndefined();
+  });
+
+  it("총 URL = 4 locale × (5 코어 + 4 trust) + 발행 카드 × 4", () => {
+    expect(sitemap()).toHaveLength(37 + publishedSlugs().length * 4);
   });
 });

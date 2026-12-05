@@ -167,7 +167,7 @@ export function BirthForm({
                 />
               </FormControl>
               <FormDescription className="text-xs">
-                Optional — add your birth time for a more accurate hour pillar and reading.
+                {t("birthTimeHint")}
               </FormDescription>
               <FormMessage>
                 {form.formState.errors.hour?.message ||
@@ -182,7 +182,7 @@ export function BirthForm({
           name="timezone"
           render={({ field }) => (
             <FormItem>
-              <FormLabel>Born in</FormLabel>
+              <FormLabel>{t("birthPlace")}</FormLabel>
               <Select onValueChange={field.onChange} value={field.value}>
                 <FormControl>
                   <SelectTrigger>
@@ -198,7 +198,7 @@ export function BirthForm({
                 </SelectContent>
               </Select>
               <FormDescription className="text-xs">
-                Auto-detected from your browser. Change if you were born elsewhere.
+                {t("birthPlaceHint")}
               </FormDescription>
               <FormMessage />
             </FormItem>

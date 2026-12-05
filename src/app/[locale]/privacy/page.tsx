@@ -1,10 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata, type LocaleParams } from "@/lib/seo";
 import { getTranslations } from "next-intl/server";
 import { Link as LocaleLink } from "@/i18n/navigation";
 
-export async function generateMetadata(): Promise<Metadata> {
-  const t = await getTranslations("Privacy");
-  return { title: t("metaTitle"), description: t("metaDescription") };
+export async function generateMetadata({ params }: LocaleParams) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Privacy" });
+  return pageMetadata(locale, "/privacy", t("metaTitle"), t("metaDescription"));
 }
 
 export default async function PrivacyPage() {

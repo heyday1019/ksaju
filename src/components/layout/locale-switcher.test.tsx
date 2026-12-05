@@ -16,15 +16,20 @@ vi.mock("@/components/ui/dropdown-menu", () => ({
   DropdownMenuContent: ({ children }: { children: React.ReactNode }) => <div>{children}</div>,
   DropdownMenuItem: ({
     children,
-    onClick,
+    onSelect,
   }: {
     children: React.ReactNode;
-    onClick?: () => void;
-  }) => <button onClick={onClick}>{children}</button>,
+    onSelect?: () => void;
+  }) => <button onClick={onSelect}>{children}</button>,
 }));
 
 describe("LocaleSwitcher", () => {
   beforeEach(() => mockReplace.mockClear());
+
+  it("선택 버튼에 현재 언어를 표시한다", () => {
+    render(<LocaleSwitcher label="언어" />);
+    expect(screen.getByRole("button", { name: "언어: EN" })).toBeInTheDocument();
+  });
 
   it("4개 locale 옵션 렌더", () => {
     render(<LocaleSwitcher />);

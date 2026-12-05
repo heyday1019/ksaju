@@ -1,8 +1,31 @@
 {
   "SiteHeader": {
     "mySaju": "我的四柱",
-    "inyeon": "緣分",
-    "tarot": "塔羅"
+    "inyeon": "配對",
+    "tarot": "塔羅",
+    "cardGuides": "牌義解說",
+    "language": "語言",
+    "navigation": "主選單"
+  },
+  "FeaturedTarot": {
+    "eyebrow": "韓風塔羅",
+    "heading": "塔羅牌中的韓國意象",
+    "intro": "戴上河回假面的愚者，會讓牌義有什麼不同？從三張代表牌開始，看看韓國傳統圖像如何為熟悉的塔羅帶來新的解讀。",
+    "fool": {
+      "title": "愚者",
+      "description": "向後掀起的河回假面與旅人的包袱"
+    },
+    "hierophant": {
+      "title": "教皇",
+      "description": "蓮花手杖與寺院的丹青彩柱"
+    },
+    "wheel": {
+      "title": "命運之輪",
+      "description": "取代輪盤的韓國傳統擲柶棋盤"
+    },
+    "all": "瀏覽所有牌義",
+    "reading": "試抽塔羅牌",
+    "trySaju": "查看我的四柱"
   },
   "Tarot": {
     "title": "塔羅 — 今日之牌",
@@ -15,7 +38,9 @@
     "shareButton": "分享 ✨",
     "changeBirthday": "更改生日",
     "spreadCta": "試試過去・現在・未來牌陣 →",
-    "cardsCta": "閱讀每張牌的意義 →"
+    "cardsCta": "閱讀每張牌的意義 →",
+    "metaTitle": "今日韓國塔羅",
+    "metaDescription": "抽一張以韓國文化為靈感的今日塔羅牌。"
   },
   "TarotSpread": {
     "title": "過去 · 現在 · 未來",
@@ -31,7 +56,9 @@
     "retry": "再試一次 🔄",
     "shareButton": "分享 ✨",
     "replay": "再抽一次 🔄",
-    "disclaimer": "僅供娛樂 🌙"
+    "disclaimer": "僅供娛樂 🌙",
+    "metaTitle": "過去、現在、未來的塔羅",
+    "metaDescription": "用三張韓國塔羅牌看看過去、現在與未來。"
   },
   "Cards": {
     "metaTitle": "塔羅牌牌義",
@@ -53,7 +80,8 @@
     "relatedHeading": "相關牌",
     "ctaTarot": "抽今天的牌 →",
     "ctaDeck": "取得整副牌 →",
-    "backToHub": "← 全部牌義"
+    "backToHub": "← 全部牌義",
+    "guideMetaTitle": "塔羅牌牌義：{card}"
   },
   "SiteFooter": {
     "cards": "牌義解說",
@@ -69,15 +97,24 @@
   "Home": {
     "cardTitle": "請輸入您的生日",
     "cardSubtitle": "將自動換算為韓國標準時間(KST)",
-    "tagline": "Saju, but make it K.",
-    "formHook": "查看你的韓國四柱命理，再看看你和偶像的配對！免費 · 30秒搞定. ✨"
+    "tagline": "在這裡探索韓國四柱與塔羅。",
+    "formHook": "查看你的韓國四柱命理，再看看你和偶像的配對！免費 · 30秒搞定. ✨",
+    "metaTitle": "KSaju · 韓國四柱命理、塔羅與 K-pop 配對",
+    "metaDescription": "探索韓國四柱命理、K-pop 配對和融入韓國文化的塔羅牌解說。",
+    "supportCta": "☕ 請我喝杯咖啡",
+    "builtInSeoul": "在首爾製作的獨立專案。",
+    "supportHeading": "喜歡 KSaju 嗎？☕",
+    "supportDescription": "本站免費使用，你的支持有助於維持營運。"
   },
   "BirthForm": {
     "dateLabel": "生日",
     "timeLabel": "出生時間（選填）",
     "timePlaceholder": "不知道的話可以跳過",
     "submit": "查看我的四柱 →",
-    "submitting": "計算中..."
+    "submitting": "計算中...",
+    "birthTimeHint": "選填：輸入出生時間即可查看時柱。",
+    "birthPlace": "出生地",
+    "birthPlaceHint": "已依瀏覽器時區設定。如果你在其他地點出生，請手動修改。"
   },
   "SajuResult": {
     "dayMasterLabel": "日主",
@@ -107,7 +144,9 @@
     "selfSubmit": "查看我的四柱",
     "selfSubmitting": "讀取中...",
     "idolSectionTitle": "K-POP 配對",
-    "partnerSectionTitle": "與重要的人配對"
+    "partnerSectionTitle": "與重要的人配對",
+    "metaTitle": "緣分：四柱配對",
+    "metaDescription": "看看你與伴侶或 K-pop 藝人的四柱配對。"
   },
   "CompatibilityModal": {
     "viewAgain": "再次查看結果 ✨",
@@ -120,7 +159,7 @@
     "tryAgain": "再試一次"
   },
   "About": {
-    "metaTitle": "關於 · KSaju",
+    "metaTitle": "關於",
     "metaDescription": "KSaju是為K-pop粉絲打造的免費四柱命理小工具。Saju, but make it K. 🌙",
     "title": "關於 KSaju",
     "tagline": "KSaju 是四柱命理，K-pop 風格。",
@@ -138,10 +177,12 @@
     "notHeading": "KSaju 不是什麼",
     "notBody": "不是正式的命理諮詢服務。我們不販售深度解讀，也不替你做人生決定。KSaju 是以輕鬆有趣的方式連結 K-pop 與韓國文化的娛樂應用。",
     "disclaimer": "僅供娛樂 🌙",
-    "back": "← 返回 KSaju"
+    "back": "← 返回 KSaju",
+    "operatorHeading": "關於營運",
+    "operatorBody": "KSaju 是在首爾製作的獨立專案。如需聯絡或提供更正，請寄信至以下地址。"
   },
   "FAQ": {
-    "metaTitle": "常見問題 · KSaju",
+    "metaTitle": "常見問題",
     "metaDescription": "關於 KSaju 的常見問題 — 四柱命理是什麼、相性如何計算、隱私處理方式。",
     "title": "常見問題",
     "q1": "這是真正的算命嗎？",
@@ -163,7 +204,7 @@
     "back": "← 返回 KSaju"
   },
   "Privacy": {
-    "metaTitle": "隱私政策 · KSaju",
+    "metaTitle": "隱私政策",
     "metaDescription": "KSaju 如何處理你的資料。僅供娛樂 🌙",
     "title": "隱私政策",
     "intro": "KSaju 是娛樂用途的四柱命理小工具。我們將資料收集降至最低。",
@@ -181,7 +222,7 @@
     "back": "← 返回 KSaju"
   },
   "Terms": {
-    "metaTitle": "使用條款 · KSaju",
+    "metaTitle": "使用條款",
     "metaDescription": "KSaju 簡單易懂的使用條款。僅供娛樂 🌙",
     "title": "使用條款",
     "intro": "使用 KSaju 即表示你同意以下簡單條款。我們盡量寫得簡短易懂。",
